@@ -1,0 +1,38 @@
+body {
+  overflow-x: hidden;
+}
+.tape {
+  width: 100%;
+  overflow: hidden;
+  background: black;
+  padding-top: 20px 0;
+  display: flex;
+  overflow-x: hidden;
+}
+
+.tape-track {
+  display: flex;
+  gap: 40px;
+  width: 100%;
+  animation: scroll 15s linear infinite;
+}
+
+.tape-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: JetBrains Mono, monospace;
+  color: white;
+}
+.dot {
+  color: #00ff66;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

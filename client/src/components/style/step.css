@@ -1,0 +1,6 @@
+.steps {
+    display:block
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}

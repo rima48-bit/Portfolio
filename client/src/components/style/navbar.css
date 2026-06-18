@@ -1,0 +1,66 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: rgb(242, 234, 214);
+}
+.navbar{
+    height: 80px;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #0D0D0D;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 18px;
+    font-family: Inter Tight, sans-serif;
+    border: none;
+    gap: 28px;
+    font-size: 13px;
+    letter-spacing: .04em;
+    list-style: none;
+}
+
+
+.name {
+    font-family: "Instrument Serif", serif;
+    font-size: 22px;
+    line-height: 31px;
+    letter-spacing: -.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    row-gap: 10px;
+    column-gap: 10px;
+}
+
+.nav-right {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 12px;
+    line-height: 17px;
+    gap: 16px;
+    align-items: center;
+    font-size: 12px;
+}
+
+.status-text{
+    font-family: Inter Tight, sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 18px;
+}
+
+.nav-links::after {
+    border-bottom: 8px solid rgb(171, 48, 48);
+}
